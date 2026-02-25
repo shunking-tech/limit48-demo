@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limit48 PLUS - ファスティング特化ドリンク</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+        }
+        .bg-custom-pattern {
+            background-image: url('https://limit48.jp/cdn/shop/files/limit48plus-img-background.png?v=1728404106');
+            background-repeat: repeat;
+        }
+        .text-shadow {
+            text-shadow: 0px 2px 4px rgba(0,0,0,0.6);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+<!-- メインコンテナ: PCでもスマホサイズに制限 (最大幅500px, 左右中央) -->
+<div class="max-w-[500px] mx-auto bg-white min-h-screen shadow-2xl relative bg-custom-pattern overflow-hidden">
+
+    <!-- 1. FV (ファーストビュー) -->
+    <section class="relative bg-white overflow-hidden pb-8">
+        <!-- 丸みのあるシェイプデザイン -->
+        <div class="absolute top-0 left-0 w-full h-[85%] bg-gradient-to-b from-red-50 to-white rounded-b-[40px] z-0"></div>
+        
+        <div class="relative z-10">
+            <!-- テキストエリア -->
+            <div class="flex flex-col items-center justify-start pt-8 px-5 text-center">
+                <span class="bg-gradient-to-r from-red-500 to-orange-400 text-white text-xs font-bold px-4 py-1.5 rounded-full mb-4 shadow-sm inline-block tracking-wider">ファスティング『特化』ドリンク</span>
+                <h1 class="text-[28px] md:text-3xl font-extrabold text-gray-900 leading-[1.3] mb-4 tracking-tight">
+                    2日間、固形物を休むだけ。<br>
+                    <span class="text-red-600">心と体が驚くほどスッキリ。</span>
+                </h1>
+                <p class="text-gray-600 font-bold text-lg bg-orange-50 px-4 py-1 rounded-md shadow-sm border border-orange-100 mb-6">頑張るのはたった２日。</p>
+            </div>
+            
+            <!-- 画像エリア（画像の周りに装飾） -->
+            <div class="px-4 relative">
+                <!-- 背景の装飾サークル -->
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-yellow-100 rounded-full mix-blend-multiply filter blur-2xl opacity-70 animate-pulse"></div>
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-orange-100 rounded-full mix-blend-multiply filter blur-2xl opacity-70 translate-x-4 -translate-y-4"></div>
+                
+                <img src="assets/fv_woman_refresh.png" alt="Limit48 PLUS FV - スッキリした女性" class="w-full max-w-[400px] mx-auto h-auto object-cover rounded-[30px] shadow-2xl relative z-10 border-4 border-white">
+                
+                <!-- 浮き出しバッジ -->
+                <div class="absolute -bottom-4 right-4 z-20 bg-white rounded-full p-2 shadow-xl border-2 border-red-500 animate-bounce">
+                    <div class="bg-red-500 text-white rounded-full w-16 h-16 flex items-center justify-center font-bold text-sm leading-tight text-center">
+                        短期<br>集中!
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. 共感・悩み -->
+    <section class="py-10 px-6 bg-white bg-opacity-90">
+        <h2 class="text-2xl font-bold text-center text-gray-800 mb-6 border-b-2 border-red-500 pb-2 inline-block relative left-1/2 -translate-x-1/2">こんなお悩みありませんか？</h2>
+        <div class="relative rounded-xl overflow-hidden shadow-lg border-2 border-gray-100">
+            <img src="assets/worried_woman.png" alt="悩む女性" class="w-full h-auto object-cover">
+            <div class="absolute bottom-0 w-full bg-gradient-to-t from-black to-transparent p-4 pb-6">
+                <ul class="text-white font-bold text-sm space-y-2 text-shadow">
+                    <li>✓ 毎日飲んでいるのに変わらない...</li>
+                    <li>✓ ダイエットがどうしても続かない...</li>
+                </ul>
+            </div>
+        </div>
+        <div class="mt-6 bg-red-50 text-red-900 p-5 rounded-lg border border-red-200">
+            <p class="font-bold text-center text-lg mb-2">原因は「胃腸のブラック労働」かも！？</p>
+            <p class="text-sm leading-relaxed text-gray-700">毎日固形物を消化するだけで、胃腸はヘトヘト。消化酵素ばかり使われて、代謝酵素（痩せやすさ）がサボっている状態です。</p>
+        </div>
+    </section>
+
+    <!-- 3. 解決策 (商品の独自性) -->
+    <section class="py-10 px-6 bg-green-50">
+        <div class="text-center mb-6">
+            <h2 class="text-2xl font-bold text-green-800 mb-2">Limit48は違います！</h2>
+            <p class="text-gray-600 font-semibold text-sm">「ついで」のファスティングではありません。</p>
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-lg mb-6 relative">
+            <img src="assets/nutrition_fruits.png" alt="栄養素とフルーツ" class="w-full h-64 object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center p-4">
+                <p class="text-white font-bold text-center text-shadow text-lg">食べないのではなく、<br>胃腸をリセット。</p>
+            </div>
+        </div>
+        <div class="bg-white p-5 rounded-lg shadow-sm border border-green-100">
+            <ul class="space-y-3 text-sm font-medium text-gray-700">
+                <li class="flex items-start"><span class="text-green-500 mr-2">✔</span> 脳が働くための最低限エネルギー（100kcal）</li>
+                <li class="flex items-start"><span class="text-green-500 mr-2">✔</span> 厚労省推奨の1日分ビタミン</li>
+                <li class="flex items-start"><span class="text-green-500 mr-2">✔</span> 食物繊維やフルーツ酵素もたっぷり</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 4. 圧倒的な継続しやすさ -->
+    <section class="py-10 px-6 bg-white bg-opacity-90">
+        <h2 class="text-2xl font-bold text-center text-gray-800 mb-6">「修行」のイメージが変わる<br><span class="text-orange-500">圧倒的な美味しさとアレンジ</span></h2>
+        <div class="rounded-xl overflow-hidden shadow-lg border-2 border-gray-100">
+            <img src="assets/arrange_drinks.png" alt="アレンジドリンク" class="w-full h-auto object-cover">
+        </div>
+        <div class="mt-6 text-center">
+            <p class="text-gray-700 font-medium leading-relaxed">
+                炭酸、豆乳、トマトジュース、ホットもOK。<br>
+                飽きないから2日間やり遂げられる。<br>
+                <span class="text-lg font-bold text-orange-600 block mt-3">「美味しいから、またやりたくなる」</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- 5. 変化のステップ -->
+    <section class="py-10 px-6 bg-blue-50">
+        <h2 class="text-2xl font-bold text-center text-blue-900 mb-8">2日間で感じる<br>３つのポジティブ変化</h2>
+        
+        <div class="space-y-6 relative before:absolute before:inset-y-0 before:left-6 before:w-1 before:bg-blue-200">
+            <!-- Step1 -->
+            <div class="flex items-start relative pb-4">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0 relative z-10 shadow-md">1</div>
+                <div class="ml-4 bg-white p-4 rounded-lg shadow-sm flex-grow border border-blue-100">
+                    <h3 class="font-bold text-blue-800 mb-1">胃腸を休める</h3>
+                    <p class="text-sm text-gray-600">「消化」を休ませ、「代謝酵素」を主役に。</p>
+                </div>
+            </div>
+            <!-- Step2 -->
+            <div class="flex items-start relative pb-4">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0 relative z-10 shadow-md">2</div>
+                <div class="ml-4 bg-white p-4 rounded-lg shadow-sm flex-grow border border-blue-100">
+                    <h3 class="font-bold text-blue-800 mb-1">腸活でスッキリ</h3>
+                    <p class="text-sm text-gray-600">翌朝のスッキリ感とお肌の調子の変化を実感。</p>
+                </div>
+            </div>
+            <!-- Step3 -->
+            <div class="flex items-start relative">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0 relative z-10 shadow-md">3</div>
+                <div class="ml-4 bg-white p-4 rounded-lg shadow-sm flex-grow border border-blue-100 mb-4">
+                    <h3 class="font-bold text-blue-800 mb-1">自己肯定感UP</h3>
+                    <p class="text-sm text-gray-600">2日間やり遂げた自分への自信。新しいライフスタイルへ。</p>
+                </div>
+            </div>
+        </div>
+        
+        <img src="assets/happy_woman.png" alt="スッキリとした女性" class="w-full h-56 object-cover rounded-xl mt-6 shadow-lg">
+    </section>
+
+    <!-- 6. オファー -->
+    <section class="py-12 px-6 bg-gray-900 text-white text-center">
+        <img src="https://limit48.jp/cdn/shop/files/limit48plus-item.jpg?v=1728249276&width=800" alt="Limit48 商品画像" class="mx-auto rounded-lg mb-6 shadow-xl w-3/4">
+        
+        <h2 class="text-2xl font-bold mb-4 text-yellow-400">まずは2日間、<br>自分をリセットしてみませんか？</h2>
+        <p class="mb-6 font-medium text-gray-300">お得な初回限定価格でスタート！<br>定期購入の縛りなし（いつでも解約・スキップ可）で安心。</p>
+        
+        <a href="#cart" class="block transform transition hover:scale-105 active:scale-95">
+            <img src="https://limit48.jp/cdn/shop/files/limit48plus-img-cta.png?v=1728404119" alt="お得に始める" class="w-full max-w-sm mx-auto shadow-2xl rounded-full">
+        </a>
+    </section>
+
+</div>
+
+</body>
+</html>
